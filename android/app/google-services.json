@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "668744718342",
+    "project_id": "my-ecormerce-project",
+    "storage_bucket": "my-ecormerce-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:668744718342:android:6c648f32c7ba80bdd54b87",
+        "android_client_info": {
+          "package_name": "com.example.ecommerce"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAELJjx29x9sDcYn2Fr9YXLXYOsTuZNfec"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
