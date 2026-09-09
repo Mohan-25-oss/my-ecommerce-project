@@ -1,9 +1,0 @@
-- [x] Fix `SplashScreen` navigation bug and `ThemeChangerDropdown`
-- [x] Fix SharedPreferences keys in `ThemeProvider` and `LocaleProvider`
-- [x] Implement `IndexedStack` in `MainNavHolderScreen` and fix tabs
-- [x] Fix syntax errors in `HomeSearchBar`
-- [x] Optimize `SignUpScreen` (dispose controllers and fix syntax)
-- [x] Fix widespread shorthand notation errors in UI components
-- [x] Final Polish: Optimize `CraftyBayApp` rebuilds
-- [x] Final Polish: Secure `SplashScreen` navigation with `mounted` check
-- [x] Final Polish: Clean up unused code/imports in `SignUpScreen`
