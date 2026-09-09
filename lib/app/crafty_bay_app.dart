@@ -2,7 +2,7 @@ import 'package:ecommerce/app/app_theme.dart';
 import 'package:ecommerce/app/providers/locale_provider.dart';
 import 'package:ecommerce/app/providers/theme_provider.dart';
 import 'package:ecommerce/app/routes.dart';
-import 'package:ecommerce/features/auth/presentation/providers/main_nav_holder_provider.dart';
+import 'package:ecommerce/features/shared/presentation/providers/main_nav_holder_provider.dart';
 import 'package:ecommerce/features/auth/presentation/screen/splash_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';

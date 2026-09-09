@@ -1,5 +1,5 @@
 import 'package:ecommerce/app/app_colors.dart';
-import 'package:ecommerce/features/auth/presentation/providers/main_nav_holder_provider.dart';
+import 'package:ecommerce/features/shared/presentation/providers/main_nav_holder_provider.dart';
 import 'package:ecommerce/features/category/presentation/screens/category_screen.dart';
 import 'package:ecommerce/features/home/presentation/screens/home_screen.dart';
 import 'package:ecommerce/features/wishlist/presentation/screens/wishlist_screen.dart';

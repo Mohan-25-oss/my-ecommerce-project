@@ -1,4 +1,4 @@
-import 'package:ecommerce/features/auth/presentation/providers/main_nav_holder_provider.dart';
+import 'package:ecommerce/features/shared/presentation/providers/main_nav_holder_provider.dart';
 import 'package:ecommerce/features/shared/presentation/widgets/category_item.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';

@@ -1,9 +1,6 @@
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-
-import '../../../../app/app_colors.dart';
-import '../../../../app/constants.dart';
-
+import '../../../../../app/app_colors.dart';
+import '../../../../../app/constants.dart';
 class PriceAndAddToCartSection extends StatelessWidget {
   const PriceAndAddToCartSection({
     super.key,
